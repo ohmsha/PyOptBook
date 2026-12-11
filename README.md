@@ -28,7 +28,12 @@
 
 
 ## **【重要】PuLPのバージョンについて**
-2026年9月25日に Python ライブラリ PuLP が3系から4系にメジャーバージョンアップしました。PuLP 4系では本書のサンプルコードをそのまま実行できないことに注意してください。本書では `requirements.txt` にてPuLP 3.2.2 を推奨しています。
+2026年9月25日に Python ライブラリ PuLP が3系から4系にメジャーバージョンアップしました。PuLP 4系では本書のサンプルコードをそのまま実行できないことに注意してください。本書では `requirements.txt` にてPuLP 3.2.2 を推奨していますが、PuLP 4系を利用したい方は `pulp4` ブランチをご利用ください。
+
+| ブランチ | PuLPのバージョン |
+| --- | --- |
+| [`main`](https://github.com/ohmsha/PyOptBook/tree/main) | 3.2.2 |
+| [`pulp4`](https://github.com/ohmsha/PyOptBook/tree/pulp4) | 4.0.0 |
 
 ### PuLP3系のインストール方法（推奨）
 書籍のサンプルコードを実行するため、PuLP 3.2.2 をインストールしてください。PuLP 3.2.2 には Python 3.9 以上が必要です。
